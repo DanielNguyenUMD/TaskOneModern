@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://clapdf4yjci51"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0rwas"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_xhfnw"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_0rwas"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=1216878216]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1774211845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_0rwas")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1978583438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=726187273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("CapsuleMesh_xhfnw")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=92752219]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 1, 0, 1.4, -1)
+mesh = SubResource("BoxMesh_0rwas")
